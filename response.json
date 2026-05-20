@@ -1,0 +1,44 @@
+{
+    "additional_kwargs": {
+        "refusal": None
+    },
+    "response_metadata": {
+        "token_usage": {
+            "completion_tokens": 193,
+            "prompt_tokens": 92,
+            "total_tokens": 285,
+            "completion_tokens_details": {
+                "accepted_prediction_tokens": None,
+                "audio_tokens": None,
+                "reasoning_tokens": 130,
+                "rejected_prediction_tokens": None
+            },
+            "prompt_tokens_details": {
+                "audio_tokens": None,
+                "cached_tokens": 0
+            },
+            "prompt_cache_hit_tokens": 0,
+            "prompt_cache_miss_tokens": 92
+        },
+        "model_provider": "openai",
+        "model_name": "deepseek-v4-pro",
+        "system_fingerprint": "fp_9954b31ca7_prod0820_fp8_kvcache_20260402",
+        "id": "7273aedc-e2cd-4773-8e93-bba12ead9c0f",
+        "finish_reason": "stop",
+        "logprobs": None
+    },
+    "id": "lc_run--019e472b-be13-7fe0-aa46-9588ece66413-0",
+    "tool_calls": [],
+    "invalid_tool_calls": [],
+    "usage_metadata": {
+        "input_tokens": 92,
+        "output_tokens": 193,
+        "total_tokens": 285,
+        "input_token_details": {
+            "cache_read": 0
+        },
+        "output_token_details": {
+            "reasoning": 130
+        }
+    }
+}
