@@ -39,3 +39,8 @@ python -m pip install virtualenv
 
 
 
+https://docs.langchain.com/oss/python/langgraph/quickstart?utm_source=chatgpt.com#2-define-model-node
+https://docs.langchain.com/oss/python/langgraph/quickstart
+
+
+[Para aprender rápido sigue este tutorial](tutorial/readme.md)
